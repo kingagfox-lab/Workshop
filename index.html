@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Jogja Forge | Workshop Kreatif</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .page-preload .animate-on-scroll {
+      opacity: 0;
+      transform: translateY(30px) scale(0.98);
+    }
+    .page-loaded .animate-on-scroll {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      transition: opacity 0.9s ease, transform 0.9s ease;
+    }
+    .page-loaded .animate-on-scroll.delay-1 { transition-delay: 0.12s; }
+    .page-loaded .animate-on-scroll.delay-2 { transition-delay: 0.24s; }
+    .page-loaded .animate-on-scroll.delay-3 { transition-delay: 0.36s; }
+    .page-loaded .animate-on-scroll.delay-4 { transition-delay: 0.48s; }
+    .page-loaded .animate-on-scroll.delay-5 { transition-delay: 0.60s; }
+    .page-loaded .animate-on-scroll.fade-in {
+      transition-property: opacity, transform;
+    }
+  </style>
+</head>
+<body class="bg-stone-50 font-sans antialiased overflow-x-hidden page-preload">
+
+  <nav id="navbar" class="animate-on-scroll fixed top-0 w-full z-50 transition-all duration-500 py-4 px-6 md:px-12 bg-amber-900/80 backdrop-blur-xl shadow-md border-b border-amber-700/30">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <div class="flex items-center gap-3 group cursor-pointer">
+        <div class="relative">
+          <i class="fas fa-hammer text-3xl text-amber-200 transition-transform duration-500 group-hover:rotate-12 group-hover:scale-110"></i>
+          <i class="fas fa-cog absolute -top-1 -right-2 text-sm text-amber-300 opacity-70 group-hover:rotate-90 transition-all duration-500"></i>
+        </div>
+        <span class="text-2xl font-bold tracking-tight text-amber-50">Jogja<span class="text-amber-300">Forge</span></span>
+      </div>
+      <div class="hidden md:flex gap-8 text-amber-100 font-medium">
+        <a href="#home" class="nav-link hover:text-amber-300 transition-colors duration-300 relative after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-0.5 after:bg-amber-400 after:transition-all after:duration-300 hover:after:w-full">Beranda</a>
+        <a href="#why" class="nav-link hover:text-amber-300 transition-colors duration-300 relative after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-0.5 after:bg-amber-400 after:transition-all after:duration-300 hover:after:w-full">Manfaat</a>
+        <a href="#location" class="nav-link hover:text-amber-300 transition-colors duration-300 relative after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-0.5 after:bg-amber-400 after:transition-all after:duration-300 hover:after:w-full">Lokasi & Info</a>
+      </div>
+      <button class="md:hidden text-amber-100 text-2xl focus:outline-none" id="menuBtn">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden flex flex-col bg-amber-900/95 backdrop-blur-lg mt-4 py-4 rounded-2xl space-y-3 text-center border border-amber-700/50">
+      <a href="#home" class="nav-link-mobile text-amber-100 py-2 hover:bg-amber-800/60 transition">Beranda</a>
+      <a href="#why" class="nav-link-mobile text-amber-100 py-2 hover:bg-amber-800/60 transition">Manfaat</a>
+      <a href="#location" class="nav-link-mobile text-amber-100 py-2 hover:bg-amber-800/60 transition">Lokasi & Info</a>
+    </div>
+  </nav>
+
+  <main class="relative">
+
+    <section id="home" class="relative min-h-screen w-full flex items-center justify-center overflow-hidden pt-20">
+      <div class="absolute inset-0 bg-cover bg-center opacity-15" style="background-image: radial-gradient(circle at 25% 40%, rgba(92, 54, 16, 0.2) 2%, transparent 2.5%), radial-gradient(circle at 75% 85%, rgba(70, 40, 12, 0.2) 1.8%, transparent 2%); background-size: 40px 40px;"></div>
+      <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-amber-900/30 via-amber-800/20 to-stone-800/30 pointer-events-none"></div>
+      
+      <div class="container max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-16 animate-on-scroll fade-up">
+          <div class="inline-block p-5 rounded-full bg-amber-800/20 backdrop-blur-sm border border-amber-600/40 shadow-2xl mb-6">
+            <div class="flex space-x-3 text-6xl text-amber-700">
+              <i class="fas fa-tools"></i>
+              <i class="fas fa-gavel"></i>
+            </div>
+          </div>
+          <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-stone-800 drop-shadow-sm"><span class="bg-clip-text text-transparent bg-gradient-to-r from-amber-800 to-stone-700">Jogja Forge</span></h1>
+          <p class="text-xl md:text-2xl text-stone-700 mt-4 max-w-2xl mx-auto font-medium italic">Ruang kreasi & bengkel modern untuk para pembuat, desainer, dan pengrajin</p>
+          <div class="w-24 h-1 bg-amber-600 mx-auto mt-6 rounded-full"></div>
+        </div>
+
+        <div class="max-w-4xl mx-auto bg-amber-50/70 backdrop-blur-sm rounded-3xl p-6 md:p-8 shadow-xl border border-amber-200/60 mb-8 animate-on-scroll fade-up delay-1">
+          <div class="flex flex-wrap items-center gap-4 justify-center">
+            <i class="fas fa-chalkboard-user text-4xl text-amber-700"></i>
+            <p class="text-lg md:text-xl text-stone-800 font-medium leading-relaxed text-center">Jogja Forge adalah workshop multifungsi yang menyediakan ruang kerja bersama, peralatan profesional, dan program pelatihan untuk mengasah keterampilan di bidang kerajinan kayu, logam, resin, serta desain produk. Kami menjembatani hobi dan profesi kreatif.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-0">
+          <div class="product-card bg-white/90 backdrop-blur-sm rounded-2xl p-5 shadow-lg border-l-8 border-amber-600 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl animate-on-scroll fade-up delay-2">
+            <i class="fas fa-drafting-compass text-4xl text-amber-700 mb-3"></i>
+            <h3 class="text-xl font-bold text-stone-800">Paket Peralatan Kayu</h3>
+            <p class="text-stone-600 mt-2">Set pahat, gergaji, amplas premium + panduan ukir.</p>
+            <span class="inline-block mt-3 text-amber-800 font-semibold text-sm">Mulai Rp 350k</span>
+          </div>
+          <div class="product-card bg-white/90 backdrop-blur-sm rounded-2xl p-5 shadow-lg border-l-8 border-amber-600 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl animate-on-scroll fade-up delay-3">
+            <i class="fas fa-cubes text-4xl text-amber-700 mb-3"></i>
+            <h3 class="text-xl font-bold text-stone-800">Workshop Intensif</h3>
+            <p class="text-stone-600 mt-2">Kelas 2 hari: ukir kayu, casting resin, & las listrik.</p>
+            <span class="inline-block mt-3 text-amber-800 font-semibold text-sm">Mulai Rp 850k</span>
+          </div>
+          <div class="product-card bg-white/90 backdrop-blur-sm rounded-2xl p-5 shadow-lg border-l-8 border-amber-600 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl animate-on-scroll fade-up delay-4">
+            <i class="fas fa-tools text-4xl text-amber-700 mb-3"></i>
+            <h3 class="text-xl font-bold text-stone-800">Rental Alat Berat</h3>
+            <p class="text-stone-600 mt-2">Mesin bubut, CNC kecil, gerinda, kompresor harian.</p>
+            <span class="inline-block mt-3 text-amber-800 font-semibold text-sm">Mulai Rp 150k/hari</span>
+          </div>
+          <div class="product-card bg-white/90 backdrop-blur-sm rounded-2xl p-5 shadow-lg border-l-8 border-amber-600 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl animate-on-scroll fade-up delay-5">
+            <i class="fas fa-palette text-4xl text-amber-700 mb-3"></i>
+            <h3 class="text-xl font-bold text-stone-800">Material Premium</h3>
+            <p class="text-stone-600 mt-2">Kayu jati, mahoni, resin epoksi, cat khusus.</p>
+            <span class="inline-block mt-3 text-amber-800 font-semibold text-sm">Harga bersaing</span>
+          </div>
+        </div>
+        <div class="absolute -bottom-12 left-1/2 transform -translate-x-1/2 w-32 h-16 opacity-20">
+          <i class="fas fa-chevron-down text-4xl text-amber-800 animate-bounce"></i>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="relative min-h-screen w-full flex items-center justify-center py-24 bg-gradient-to-b from-amber-100/50 via-stone-100 to-amber-50/70">
+      <div class="absolute inset-0 overflow-hidden pointer-events-none">
+        <div class="absolute top-20 left-10 w-72 h-72 bg-amber-700/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-10 right-10 w-96 h-96 bg-stone-700/5 rounded-full blur-3xl"></div>
+      </div>
+      <div class="container max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-16 animate-on-scroll fade-up">
+          <span class="text-amber-700 font-semibold tracking-wide uppercase bg-amber-200/50 px-4 py-1 rounded-full text-sm">Mengapa kami berbeda?</span>
+          <h2 class="text-4xl md:text-5xl font-bold text-stone-800 mt-4">Lebih dari sekadar toko <br> <span class="text-amber-700">Tempat transformasi keterampilan</span></h2>
+          <div class="w-20 h-1 bg-amber-600 mx-auto mt-6 rounded-full"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-10 lg:gap-14">
+          <div class="space-y-8">
+            <div class="flex gap-5 items-start bg-white/60 backdrop-blur-sm p-5 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300 border border-amber-200/50 animate-on-scroll fade-right">
+              <div class="bg-amber-800/20 p-3 rounded-full"><i class="fas fa-chalkboard-user text-3xl text-amber-700"></i></div>
+              <div><h3 class="text-xl font-bold text-stone-800">Bimbingan Mentor Ahli</h3><p class="text-stone-600">Instruktur bersertifikat dengan pengalaman industri, siap membimbing dari nol hingga mahir.</p></div>
+            </div>
+            <div class="flex gap-5 items-start bg-white/60 backdrop-blur-sm p-5 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300 border border-amber-200/50 animate-on-scroll fade-right delay-1">
+              <div class="bg-amber-800/20 p-3 rounded-full"><i class="fas fa-users text-3xl text-amber-700"></i></div>
+              <div><h3 class="text-xl font-bold text-stone-800">Komunitas Kreatif Aktif</h3><p class="text-stone-600">Kolaborasi, pameran karya, dan diskusi rutin antar member mendorong inovasi.</p></div>
+            </div>
+            <div class="flex gap-5 items-start bg-white/60 backdrop-blur-sm p-5 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300 border border-amber-200/50 animate-on-scroll fade-right delay-2">
+              <div class="bg-amber-800/20 p-3 rounded-full"><i class="fas fa-microchip text-3xl text-amber-700"></i></div>
+              <div><h3 class="text-xl font-bold text-stone-800">Peralatan Kelas Industri</h3><p class="text-stone-600">Mesin CNC, laser cutter, workshop kayu & logam standar profesional.</p></div>
+            </div>
+          </div>
+          <div class="space-y-8">
+            <div class="flex gap-5 items-start bg-white/60 backdrop-blur-sm p-5 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300 border border-amber-200/50 animate-on-scroll fade-left">
+              <div class="bg-amber-800/20 p-3 rounded-full"><i class="fas fa-hand-holding-usd text-3xl text-amber-700"></i></div>
+              <div><h3 class="text-xl font-bold text-stone-800">Harga Terjangkau & Fleksibel</h3><p class="text-stone-600">Paket langganan bulanan, drop-in, atau kelas intensif tanpa menguras kantong.</p></div>
+            </div>
+            <div class="flex gap-5 items-start bg-white/60 backdrop-blur-sm p-5 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300 border border-amber-200/50 animate-on-scroll fade-left delay-1">
+              <div class="bg-amber-800/20 p-3 rounded-full"><i class="fas fa-certificate text-3xl text-amber-700"></i></div>
+              <div><h3 class="text-xl font-bold text-stone-800">Sertifikasi & Portofolio</h3><p class="text-stone-600">Setelah menyelesaikan program, dapatkan sertifikat kompetensi dan bantuan membangun portofolio.</p></div>
+            </div>
+            <div class="mt-6 p-6 bg-amber-900/10 border-l-4 border-amber-700 rounded-2xl backdrop-blur-sm animate-on-scroll fade-up delay-2">
+              <i class="fas fa-quote-left text-amber-700 text-2xl mr-2"></i>
+              <p class="text-stone-700 italic text-lg">"Bergabung dengan Jogja Forge mengubah hobi saya menjadi bisnis custom furniture. Fasilitas dan komunitasnya luar biasa!"</p>
+              <p class="font-semibold text-stone-800 mt-3">— Dewi Sartika, Alumni Workshop Kayu</p>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 mt-20 text-center">
+          <div class="bg-white/50 p-4 rounded-2xl border border-amber-300/40 animate-on-scroll fade-up"><span class="text-3xl font-black text-amber-800">150+</span><p class="text-stone-700">Proyek berhasil</p></div>
+          <div class="bg-white/50 p-4 rounded-2xl border border-amber-300/40 animate-on-scroll fade-up delay-1"><span class="text-3xl font-black text-amber-800">24</span><p class="text-stone-700">Kelas per bulan</p></div>
+          <div class="bg-white/50 p-4 rounded-2xl border border-amber-300/40 animate-on-scroll fade-up delay-2"><span class="text-3xl font-black text-amber-800">98%</span><p class="text-stone-700">Member puas</p></div>
+          <div class="bg-white/50 p-4 rounded-2xl border border-amber-300/40 animate-on-scroll fade-up delay-3"><span class="text-3xl font-black text-amber-800">12+</span><p class="text-stone-700">Instruktur ahli</p></div>
+        </div>
+      </div>
+    </section>
+    <section id="location" class="relative min-h-screen w-full flex items-center justify-center py-24 bg-stone-900 text-stone-100">
+      <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath fill='%23a16236' fill-opacity='0.05' d='M50 20 L70 40 L50 60 L30 40 Z M150 120 L170 140 L150 160 L130 140 Z'/%3E%3C/svg%3E')] opacity-20"></div>
+      <div class="container max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-14 animate-on-scroll fade-up">
+          <i class="fas fa-map-pin text-4xl text-amber-400 mb-3"></i>
+          <h2 class="text-4xl md:text-5xl font-bold text-amber-100">Kunjungi Workshop Kami</h2>
+          <div class="w-20 h-1 bg-amber-500 mx-auto mt-4 rounded-full"></div>
+          <p class="text-amber-200/80 mt-3 max-w-2xl mx-auto">Tempat di mana ide berubah menjadi karya nyata</p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-12 items-start">
+          <div class="bg-amber-950/50 backdrop-blur-md rounded-3xl p-6 border border-amber-700/40 shadow-2xl animate-on-scroll fade-right">
+            <div class="flex items-center gap-3 border-b border-amber-700/40 pb-4 mb-5">
+              <i class="fas fa-location-dot text-3xl text-amber-400"></i>
+              <h3 class="text-2xl font-bold text-amber-200">Alamat Workshop</h3>
+            </div>
+            <p class="text-lg text-stone-200 leading-relaxed"><i class="fas fa-road mr-2 text-amber-400"></i> Jl. Karya Cipta No. 88, Kawasan Kreatif, Yogyakarta 55181</p>
+            <div class="mt-6 bg-amber-900/60 rounded-2xl p-4 border border-amber-600/50">
+              <iframe class="w-full h-56 rounded-xl shadow-md" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.135537609847!2d110.367421!3d-7.797068!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a5787bd5b3bc5%3A0xd217f6a5e38c5e6c!2sYogyakarta!5e0!3m2!1sen!2sid!4v1697654321098!5m2!1sen!2sid" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="mt-5 flex gap-4 text-sm text-amber-200">
+              <span><i class="fas fa-bus"></i> 5 menit dari Tugu Jogja</span>
+              <span><i class="fas fa-parking"></i> Area parkir luas</span>
+            </div>
+          </div>
+
+          <div class="space-y-6 animate-on-scroll fade-left">
+            <div class="bg-amber-950/50 backdrop-blur-md rounded-3xl p-6 border border-amber-700/40">
+              <div class="flex items-center gap-3 mb-4">
+                <i class="fas fa-clock text-2xl text-amber-400"></i>
+                <h3 class="text-xl font-bold text-amber-200">Jam Operasional</h3>
+              </div>
+              <ul class="space-y-2 text-stone-200">
+                <li class="flex justify-between"><span>Senin - Jumat:</span><span class="font-semibold">09.00 - 20.00</span></li>
+                <li class="flex justify-between"><span>Sabtu:</span><span class="font-semibold">10.00 - 18.00</span></li>
+                <li class="flex justify-between"><span>Minggu & Libur Nasional:</span><span class="font-semibold">Tutup (kecuali event khusus)</span></li>
+              </ul>
+            </div>
+            <div class="bg-amber-950/50 backdrop-blur-md rounded-3xl p-6 border border-amber-700/40">
+              <div class="flex items-center gap-3 mb-4">
+                <i class="fas fa-info-circle text-2xl text-amber-400"></i>
+                <h3 class="text-xl font-bold text-amber-200">Info Workshop & Layanan</h3>
+              </div>
+              <div class="grid grid-cols-1 gap-3 text-stone-100">
+                <p><i class="fas fa-wrench text-amber-400 w-6"></i> Kelas reguler: Ukir kayu, Kerajinan logam, Desain 3D</p>
+                <p><i class="fas fa-calendar-week text-amber-400 w-6"></i> Workshop akhir pekan: Setiap Sabtu (pukul 13.00 - 17.00)</p>
+                <p><i class="fas fa-hand-sparkles text-amber-400 w-6"></i> Layanan konsultasi proyek custom & rapid prototyping</p>
+                <p><i class="fas fa-shield-alt text-amber-400 w-6"></i> Alat pelindung diri & asuransi untuk member aktif</p>
+              </div>
+            </div>
+            <div class="bg-amber-950/50 backdrop-blur-md rounded-3xl p-6 border border-amber-700/40 flex flex-wrap justify-between items-center gap-4">
+              <div>
+                <p class="text-amber-300 font-semibold"><i class="fas fa-phone-alt mr-2"></i> Kontak & Sosial</p>
+                <div class="flex gap-4 mt-2 text-2xl">
+                  <a href="#" class="hover:text-amber-300 transition"><i class="fab fa-whatsapp"></i></a>
+                  <a href="#" class="hover:text-amber-300 transition"><i class="fab fa-instagram"></i></a>
+                  <a href="#" class="hover:text-amber-300 transition"><i class="fab fa-youtube"></i></a>
+                  <a href="#" class="hover:text-amber-300 transition"><i class="fab fa-tiktok"></i></a>
+                </div>
+              </div>
+              <div class="text-right">
+                <p class="text-amber-200">📞 +62 812 3456 7890</p>
+                <p class="text-amber-200 text-sm">✉️ Workshopjogja@artisansforge.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- tombol ajakan -->
+        <div class="flex justify-center mt-14 animate-on-scroll fade-up">
+          <a href="#" class="group relative px-8 py-3 bg-amber-700 hover:bg-amber-600 text-amber-50 font-bold rounded-full shadow-xl transition-all duration-300 flex items-center gap-2 overflow-hidden"><span>Jadwalkan Kunjungan</span> <i class="fas fa-arrow-right group-hover:translate-x-1 transition"></i><div class="absolute inset-0 bg-white/20 skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="animate-on-scroll bg-stone-900 text-stone-400 py-8 border-t border-amber-800/30 text-center text-sm">
+    <p>© 2025 Jogja Forge Workshop — Merajut keterampilan, menuangkan kreasi.</p>
+  </footer>
+  <script src="script.js"></script>
+  <script>
+    window.addEventListener('load', () => {
+      const root = document.documentElement;
+      requestAnimationFrame(() => {
+        root.classList.remove('page-preload');
+        root.classList.add('page-loaded');
+      });
+    });
+  </script>
+</body>
+</html>
